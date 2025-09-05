@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+</head>
+
+<body>
+    <header>
+        <h1>Kaish</h1>
+        <p>Aspiring web developer</p>
+    </header>
+    <hr>
+    <section>
+        <h2>Career Objective</h2>
+        <p>Motivated first-year student pursuing a Diploma in Electronics
+            & communication with strong interest in web development.
+            Seeking opportunities to learn, contribute to projects, and
+            grow as a developer within a collaborative environment. </p>
+    </section>
+    <hr>
+    <section>
+        <h2>Education </h2>
+        <ul>
+            <li><strong>Diploma in electronics & communication engineering </strong>
+            2025 to 2028<br>
+            Jamia Millia Islamia , Delhi-110025
+</li>
+            <li> <strong>Higher secondary education (12th grade) </strong>
+            2023<br>
+            Govt boys sr sec school no-2 uttam nagar New Delhi-110059
+            </li>
+            <li><strong>Secondary education (10th grade) </strong>
+            2021<br>
+            Govt co-ed sec school vipin garden, New Delhi-110059
+            </li>
+        </ul>
+    </section>
+    <hr>
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS (beginner)</li>
+            <li>Javascript(learning)</li>
+        </ul>
+    </section>
+    <hr>
+    <footer>
+        <h2>Contact</h2>
+        <ul>
+            <li><a href="Resume.pdf" download >download resume</a></li>
+            <li>Email: <a href="mailto:ansarikaish006@gmail.com">ansarikaish006@gmail.com</a></li>
+            <li>github.com:
+                <a href="https://github.com/ansarikaish006" target="_blank">ansarikaish006</a>
+            </li>
+            <li>linkedin.com:
+                <a href="https://linkedin.com/in/Mrkaish" target="_blank">Mr kaish</a>
+            </li>
+        </ul>
+    </footer>
+</body>
+
+</html>
